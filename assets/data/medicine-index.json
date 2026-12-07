@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": 1,
     "title": "Medicure Indian Homoeopathic Medicine Encyclopedia",
-    "generatedAt": "2026-08-11T21:27:16.898Z",
+    "generatedAt": "2026-12-07T02:59:05.837Z",
     "catalogScope": "Indian manufacturer product ranges and PCIM&H-linked medicine identities",
     "remedies": 2030,
     "products": 2993,
@@ -23317,8 +23317,8 @@
       "searchText": "dr reckeweg alfalfa tonic dr reckeweg"
     },
     {
-      "id": "cf6d9ec9809274e2",
-      "slug": "dr-reckeweg-r1-aeca2a92",
+      "id": "7397bd15c6f06b38",
+      "slug": "dr-reckeweg-r1-5e783dc2",
       "type": "combination",
       "canonicalName": "Dr. Reckeweg R1",
       "banglaName": "",
@@ -24045,10 +24045,10 @@
       "searchText": "dr reckeweg r3 drops dr reckeweg"
     },
     {
-      "id": "9d05148c0cae6b36",
-      "slug": "dr-reckeweg-r30-d7655b6a",
+      "id": "152988858aedde02",
+      "slug": "dr-reckeweg-r30-non-d7655b6a",
       "type": "combination",
-      "canonicalName": "Dr. Reckeweg R30",
+      "canonicalName": "Dr. Reckeweg R30 Non",
       "banglaName": "",
       "synonyms": [],
       "scientificIdentity": "",
@@ -24068,7 +24068,7 @@
       "productCount": 1,
       "indication": "An ointment for the rheumatism of muscles and joints, neuralgias and sciatica. Degenerative processes of the intervertebral discs, osteoarthritis, amputation neuralgias. Paralysis due to stroke, facial paralysis, osteochondritis. Contusions, aching of muscles, sprains. Boils and carbuncles.Do not apply ointment to face except incase of facial paralysis.",
       "indicationType": "manufacturer",
-      "searchText": "dr reckeweg r30 ointment dr reckeweg"
+      "searchText": "dr reckeweg r30 non ointment dr reckeweg"
     },
     {
       "id": "e22dd3ad51793a83",
